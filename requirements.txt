@@ -1,0 +1,6 @@
+google-cloud-bigquery
+pandas
+numpy
+scikit-learn
+db-dtypes
+pyarrow
